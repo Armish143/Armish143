@@ -9,10 +9,10 @@ MERN Stack Developer from  Pakistan. I build full-stack web apps with React, Nod
 - **Tools:** Git, GitHub
 
 ## Projects
-- E-commerce Platform (in progress)
-- Quizzy (in progress)
-- Mughal Mehal Hotel Management System
-- FYP (Final Year Project)
+- CLOTHGAP ecommernce
+- QuizfyAI 
+- Hotel Management System FYP
+
 
 ## Contact
 - Email: aarn69870@gmail.com
