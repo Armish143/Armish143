@@ -26,4 +26,4 @@ Quiz website that loads multiple-choice questions from the Open Trivia DB API.
 ## Contact
 
 - Email: aarn69870@gmail.com
-- LinkedIn: add-your-link-here
+- LinkedIn: www.linkedin.com/in/armish-noor
